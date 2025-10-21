@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+openapi_diff/__init__.py
+openapi_diff/categorizer.py
+openapi_diff/cli.py
+openapi_diff/comparator.py
+openapi_diff/ingestor.py
+openapi_diff/models.py
+openapi_diff/reporter.py
+openapi_diff_tool.egg-info/PKG-INFO
+openapi_diff_tool.egg-info/SOURCES.txt
+openapi_diff_tool.egg-info/dependency_links.txt
+openapi_diff_tool.egg-info/entry_points.txt
+openapi_diff_tool.egg-info/requires.txt
+openapi_diff_tool.egg-info/top_level.txt
