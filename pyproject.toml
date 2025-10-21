@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openapi-diff-tool"
+version = "0.1.0"
+description = "Detect and report added/modified endpoints between two OpenAPI JSON files"
+authors = [{name = "Your Team"}]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "click>=8.1",
+]
+
+[project.scripts]
+openapi-diff = "openapi_diff.cli:main"
